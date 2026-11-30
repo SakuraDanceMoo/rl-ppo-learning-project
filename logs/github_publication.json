@@ -1,0 +1,76 @@
+{
+  "repository": "SakuraDanceMoo/rl-ppo-learning-project",
+  "url": "https://github.com/SakuraDanceMoo/rl-ppo-learning-project",
+  "visibility": "public",
+  "branch": "main",
+  "verified_content_commit": "9f17174dd3840971b2a614ce9e48f1a81c5be1fc",
+  "verified_tree": "d8c633e754b5204f39a874335cb63f53e20416df",
+  "all_committed_blobs_match_remote": true,
+  "verified_files": 50,
+  "AI_USE_absent": true,
+  "nested_extraction_excluded": true,
+  "anonymous_repository_read_passed": true,
+  "binary_sha256_checks": [
+    {
+      "path": "docs/assets/ppo_learning_curve.png",
+      "sha256": "30ac6092232c8f349c1cb5f8315927cd0478c7b6512cdead6ea51d012ac03410",
+      "matches": true
+    },
+    {
+      "path": "docs/assets/rlhf_comparison.png",
+      "sha256": "93bebc0c748ee3841acd1aff11e685028be9e92cffbd3092e632d6a1b56723b5",
+      "matches": true
+    },
+    {
+      "path": "docs/reports/RL项目阶段报告.docx",
+      "sha256": "9ae94bc27789f2642ca6d228246211400f1145f586c102a4ee452731a1e6b68e",
+      "matches": true
+    },
+    {
+      "path": "source/RL_ppo_report.pptx",
+      "sha256": "13a79a18324e0d386da01b58f782f14d9549e6d6f06958141def7e903953e046",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_01_image_01.png",
+      "sha256": "bd361cc220f2c646fba51b2b538ff34029bdfcade4d5365e222f4f0598099ef0",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_02_image_01.png",
+      "sha256": "31c18bfa8c5f1b355080e302b88c38e12994ed1af8ff2b69863f9dfb978d180b",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_03_image_01.png",
+      "sha256": "f315ac9955b3d77a993d1a75ddda42f56ee5101d88cb21f24de559144e8c3f41",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_04_image_01.png",
+      "sha256": "12bd51748cc985ded7575ac97319a65a4b19c44c0abdcd13f8e097735e8e0950",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_05_image_01.png",
+      "sha256": "c89e0d37e36741203a3615575ccecbf98f2fd2ddbd35641c55ad49971b648e47",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_06_image_01.png",
+      "sha256": "3265dd5e72fbfd5b47d3645a1b32852b17696bff03254d017711d9e0a518b3be",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_08_image_01.png",
+      "sha256": "2db3ff52d86945284890e078f982e4e7dcc66e02f91bfc7aeb1b06aae7e31f05",
+      "matches": true
+    },
+    {
+      "path": "source/assets/slide_09_image_01.png",
+      "sha256": "da4e652e9b55688f7046c1b4bcf702deece0154c2c8cf7eecada5f78dafddb8d",
+      "matches": true
+    }
+  ],
+  "note": "This receipt verifies the content commit named above. A subsequent commit adds this receipt and refreshes the manifest."
+}

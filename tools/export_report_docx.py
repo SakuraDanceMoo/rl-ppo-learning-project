@@ -3,6 +3,7 @@
 Requires python-docx. Markdown remains the authoritative report source.
 """
 import re
+import argparse
 from pathlib import Path
 
 from docx import Document
@@ -13,7 +14,10 @@ from docx.shared import Inches, Pt
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    source = root / 'docs/reports/RL项目阶段报告.md'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source', type=Path, default=root / 'docs/reports/RL项目阶段报告.md')
+    args = parser.parse_args()
+    source = args.source.resolve()
     doc = Document()
     section = doc.sections[0]
     section.top_margin = Inches(0.7)

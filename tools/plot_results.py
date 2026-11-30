@@ -12,10 +12,11 @@ import matplotlib.pyplot as plt
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--output-dir', type=Path, default=None)
     args = parser.parse_args()
     root = args.root
     summary = json.loads((root / 'results/summary.json').read_text(encoding='utf-8'))
-    out = root / 'docs/assets'
+    out = args.output_dir if args.output_dir is not None else root / 'docs/assets'
     out.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), layout='constrained')
     for run in summary['lineworld']:

@@ -66,3 +66,10 @@ python tools/export_report_docx.py
 LineWorld使用表格参数和解析梯度实现PPO，展示算法数据流。RLHF示例只在4个提示、每题4个预设回答中选择，候选特征和偏好标签为教学构造；奖励模型没有读取真实文本语义。它们能检查更新方向和反馈过程，不能作为大模型能力提升、真实幻觉消除或跨任务泛化的证据。DPO和GRPO沿用PPT的展望定位，本次代码未实现两种训练算法。
 
 实验阶段、指标和复现依据见 [实验记录](docs/experiments/2026-11-30.md)。
+
+## GitHub与分类交付
+
+公开仓库为 https://github.com/SakuraDanceMoo/rl-ppo-learning-project 。
+[发布核验回执](logs/github_publication.json)记录所核验的内容提交与二进制哈希。
+[分类打包工具](tools/package_classified.py)将交付划分为PPT、文档和代码三个目录，
+并调整相对文档链接；[解压验证记录](logs/classified_zip_validation.json)保存代码重跑与哈希核验结果。

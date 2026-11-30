@@ -1,0 +1,14 @@
+{
+  "classified_zip": "D:\\AgentProject2026\\RL_PPO_分类交付_20261130.zip",
+  "sha256": "c086c16497f4e7fc635b66cea327f3bcb67f2fea4843a6b25f12338e98df9461",
+  "files": 45,
+  "AI_USE_absent": true,
+  "three_categories": [
+    "01_PPT",
+    "02_文档",
+    "03_代码"
+  ],
+  "extracted_code_run_passed": true,
+  "algorithm_tests": 6,
+  "all_manifest_hashes_match": true
+}
