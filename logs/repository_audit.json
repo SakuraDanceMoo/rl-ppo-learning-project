@@ -1,0 +1,16 @@
+{
+  "structure_and_raw_hash_checks_passed": true,
+  "stage_count": 0,
+  "ready_to_publish": true,
+  "stages": [],
+  "raw_checks": [],
+  "git": {
+    "committed_files": 49,
+    "head": "9b69f6dc1836aba1a65c7a512bb6d5a846cfc121",
+    "tree": "7b34b0993d18acec56a04f08c449e23a11deb8f8",
+    "worktree_changes": false,
+    "credential_file_paths": [],
+    "committed_raw_checks": []
+  },
+  "note": "Directory readiness is separate from experiment completion; planned deliverables may be absent."
+}
