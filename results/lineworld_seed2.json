@@ -1,0 +1,42 @@
+{
+  "seed": 2,
+  "updates": 60,
+  "rollout": 128,
+  "training_environment_steps": 7680,
+  "initial": {
+    "mean_return": 0.03654999999999998,
+    "success_rate": 0.55,
+    "episodes": 200,
+    "eval_seed": 1002
+  },
+  "final": {
+    "mean_return": 0.9536,
+    "success_rate": 0.995,
+    "episodes": 200,
+    "eval_seed": 1002
+  },
+  "right_probability_by_state": [
+    0.5,
+    0.9756306170971807,
+    0.9959815402722629,
+    0.9989579475859133,
+    0.9995814858007438,
+    0.9964660506153891,
+    0.5
+  ],
+  "conditions": {
+    "positions": 7,
+    "start": 3,
+    "slip": 0.1,
+    "timeout": 24,
+    "step_cost": 0.01,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "epsilon": 0.2,
+    "epochs": 4,
+    "minibatch": 32,
+    "actor_lr": 0.04,
+    "critic_lr": 0.08,
+    "entropy_coef": 0.01
+  }
+}

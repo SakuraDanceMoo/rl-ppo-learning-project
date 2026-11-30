@@ -1,0 +1,11 @@
+test_clip_directions (__main__.AlgorithmChecks.test_clip_directions) ... ok
+test_exact_kl_gradient_finite_difference (__main__.AlgorithmChecks.test_exact_kl_gradient_finite_difference) ... ok
+test_gae_terminal_and_timeout (__main__.AlgorithmChecks.test_gae_terminal_and_timeout) ... ok
+test_logprob_gradient_finite_difference (__main__.AlgorithmChecks.test_logprob_gradient_finite_difference) ... ok
+test_reward_pair_partition (__main__.AlgorithmChecks.test_reward_pair_partition) ... ok
+test_update_preserves_frozen_inputs_and_improves_preferred_action (__main__.AlgorithmChecks.test_update_preserves_frozen_inputs_and_improves_preferred_action) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.036s
+
+OK

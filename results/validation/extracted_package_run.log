@@ -1,0 +1,32 @@
+LineWorld seed=0: 0.515 -> 1.000
+LineWorld seed=1: 0.460 -> 1.000
+LineWorld seed=2: 0.550 -> 0.995
+{
+  "rlhf_initial": {
+    "episodes": 2000,
+    "mean_reward_model_score": 2.1037955648533293,
+    "preferred_candidate_rate": 0.4915,
+    "mean_kl_to_sft_reference": 0.0,
+    "regularized_objective": 2.1037955648533293
+  },
+  "rlhf_final": {
+    "episodes": 2000,
+    "mean_reward_model_score": 3.067052635383297,
+    "preferred_candidate_rate": 0.991,
+    "mean_kl_to_sft_reference": 0.8765863457348076,
+    "regularized_objective": 2.891735366236311
+  },
+  "aggregate": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "initial_success_mean": 0.5083333333333333,
+    "final_success_mean": 0.9983333333333333,
+    "final_success_population_std": 0.0023570226039551605,
+    "initial_return_mean": -0.04195000000000006,
+    "final_return_mean": 0.9594999999999989
+  },
+  "elapsed_seconds": 0.8068226000177674
+}

@@ -1,0 +1,55 @@
+{
+  "seed": 7,
+  "updates": 80,
+  "rollout": 128,
+  "training_environment_steps": 10240,
+  "preference_pairs": 8,
+  "heldout_pair_accuracy": 1.0,
+  "reward_model_weights": [
+    1.0895297324950493,
+    2.6292661527489325,
+    2.037658474039582
+  ],
+  "beta_kl_penalty": 0.2,
+  "initial": {
+    "episodes": 2000,
+    "mean_reward_model_score": 2.10379556485332,
+    "preferred_candidate_rate": 0.4915,
+    "mean_kl_to_sft_reference": 0.0,
+    "regularized_objective": 2.10379556485332
+  },
+  "final": {
+    "episodes": 2000,
+    "mean_reward_model_score": 3.0670526353832868,
+    "preferred_candidate_rate": 0.991,
+    "mean_kl_to_sft_reference": 0.8765863457345185,
+    "regularized_objective": 2.8917353662363827
+  },
+  "response_policy_by_prompt": [
+    [
+      0.7747400817660174,
+      0.21198675861191546,
+      0.01045910497291023,
+      0.0028140546491568744
+    ],
+    [
+      0.8862717556649625,
+      0.11043674544885827,
+      0.002091775193809601,
+      0.0011997236923696395
+    ],
+    [
+      0.7405245884272572,
+      0.2508965180622615,
+      0.001559458143240778,
+      0.007019435367240391
+    ],
+    [
+      0.14487610039533078,
+      0.8485725422743905,
+      0.0030132249464621895,
+      0.0035381323838165387
+    ]
+  ],
+  "warning": "Finite hand-authored candidate set; no language model was generated or trained."
+}

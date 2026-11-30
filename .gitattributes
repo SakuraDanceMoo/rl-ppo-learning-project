@@ -1,0 +1,6 @@
+# Preserve the exact validated bytes of source material, metrics and manifests.
+* -text
+**/data/raw/** -text
+*.pptx binary
+*.docx binary
+*.png binary

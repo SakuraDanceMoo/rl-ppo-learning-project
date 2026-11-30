@@ -1,0 +1,9 @@
+[project]
+name = "rl-ppo-course-project"
+version = "1.0.0"
+description = "Dependency-free tabular PPO and finite-response RLHF teaching experiments"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 100

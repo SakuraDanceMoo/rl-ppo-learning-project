@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "source_ppt_sha256": "13a79a18324e0d386da01b58f782f14d9549e6d6f06958141def7e903953e046",
+  "slides": 10,
+  "source_images": 8,
+  "markdown_links_valid": true,
+  "docx_result_figures": 2,
+  "algorithm_tests": 6,
+  "extracted_package_reproduces_recorded_metrics": true,
+  "original_run_python": "3.14.7 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 10:12:46) [MSC v.1942 64 bit (AMD64)]",
+  "verification_run_python": "3.11.16 | packaged by conda-forge | (main, Sep  2 2026, 23:31:17) [MSC v.1944 64 bit (AMD64)]",
+  "core_third_party_dependencies": [],
+  "source_ppt_preserved": true,
+  "verification_directory": "D:\\AgentProject2026\\.temp\\rl_delivery_github_check_20261130"
+}
